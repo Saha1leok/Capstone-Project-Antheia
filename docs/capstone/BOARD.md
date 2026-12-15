@@ -2,6 +2,8 @@
 
 Snapshot as of 15 December 2026. Ayaulym owns delivery and self-verification. Independent review is pending. For solo work, the WIP limit is one implementation ticket.
 
+The [live Antheia MVP board](https://github.com/users/Saha1leok/projects/2/views/1) contains the three active issues in Review / QA. The table below records the same state for reviewers who use the repository evidence.
+
 | Charter & Setup | To Do | In Progress | Review / QA | Done |
 | --- | --- | --- | --- | --- |
 | — | — | — | [#1 Charter and MVP](https://github.com/Saha1leok/Capstone-Project-Antheia/issues/1) | — |
