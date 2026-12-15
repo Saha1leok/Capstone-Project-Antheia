@@ -1,0 +1,22 @@
+:root {
+  font: 1rem/1.5 system-ui, sans-serif;
+  color: #222629;
+  background: #f6f5f1;
+}
+
+body { margin: 0; }
+main { max-width: 40rem; padding: 2.5rem 1rem; margin: auto; }
+h1 { margin-bottom: 0; }
+form { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+label { display: grid; align-content: start; gap: .35rem; }
+input, select, button { box-sizing: border-box; width: 100%; border-radius: .35rem; padding: .65rem; font: inherit; }
+input, select { background: white; color: inherit; border: 1px solid #747a76; }
+button { grid-column: 1 / -1; border: 0; background: #174c3d; color: white; cursor: pointer; }
+:focus-visible { outline: .2rem solid #126e54; outline-offset: .2rem; }
+article { margin-top: 1rem; border: 1px solid #c4c9c6; border-radius: .5rem; padding: 1rem; background: white; }
+h2 { margin-top: 0; }
+.source { color: #505954; font-size: .9rem; }
+
+@media (max-width: 40rem) {
+  form { grid-template-columns: 1fr; }
+}
