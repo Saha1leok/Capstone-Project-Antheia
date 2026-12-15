@@ -1,12 +1,12 @@
 # Capstone Project Antheia
 
-Antheia helps shoppers find outfits that suit an occasion and stay within a budget. The CLO1/CLO3 MVP is the offline guest outfit demo. It filters a labelled sample catalog by style, occasion and maximum budget, and shows item prices, a subtotal or a clear no-match message.
+Antheia explores how shoppers can choose clothing colors and combinations. The CLO1/CLO3 MVP is the offline Antheia prototype in `frontend/offline-mvp/dist`. It includes Style DNA, a sample Color & Style walkthrough, a rule-based AI Stylist chat and My Closet.
 
 ## Run the MVP
 
-Use the [demo files from PR #5](https://github.com/Saha1leok/Capstone-Project-Antheia/tree/20e4c25bb97f9821ed6ed2a6faf29134e51dfc84/frontend/demo). Download the folder with its assets and open `frontend/demo/index.html` locally. Run `node --test frontend/demo/outfits.test.js` from the root of the demo branch to verify the filtering logic.
+From the repository root, run `python3 -m http.server 8771 --bind 127.0.0.1 --directory frontend/offline-mvp/dist` and open `http://127.0.0.1:8771/`. The build serves all assets locally.
 
-Accounts, saved wardrobes, live retailer feeds and photo-based styling are future product work.
+Favorites and manually named wardrobe items are saved in browser storage. Live AI, retailer feeds, accounts and photo-based styling are future product work. The guest budget prototype in PR #5 is a separate experiment.
 
 ## Evidence
 

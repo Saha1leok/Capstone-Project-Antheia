@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6fc">
+  <meta name="description" content="Try the Antheia AI Stylist conversation with sample outfit and color advice.">
+  <title>AI Stylist · Antheia</title>
+  <link rel="stylesheet" href="./closet.css">
+  <link rel="stylesheet" href="./dna.css">
+  <link rel="stylesheet" href="./chat.css">
+  <script src="./closet.js" defer></script>
+  <script src="./chat.js" defer></script>
+</head>
+<body class="dna chat">
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
+    <symbol id="sparkle" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0c1.55 6.48 5.52 10.45 12 12-6.48 1.55-10.45 5.52-12 12C10.45 17.52 6.48 13.55 0 12 6.48 10.45 10.45 6.48 12 0Z"/></symbol>
+    <symbol id="home" viewBox="0 0 24 24"><path d="m4 10 8-7 8 7v10H4z"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="13" cy="10" r="5"/><path d="m9.5 13.5-4 4"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></symbol>
+    <symbol id="closet" viewBox="0 0 24 24"><path d="M7 18h10m-8 3h6m-3-3v3m-2-10a3 3 0 1 1 4 0 4 4 0 1 1-4 5 4 4 0 1 1 0-5Z"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M20.8 9.2c0 4-5.1 7.3-8.8 10.2-3.7-2.9-8.8-6.2-8.8-10.2 0-5 6.3-6.3 8.8-2.4 2.5-3.9 8.8-2.6 8.8 2.4Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+    <symbol id="wave" viewBox="0 0 32 32"><path d="m5 13 8 6v-9l14 11"/></symbol>
+    <symbol id="attach" viewBox="0 0 24 24"><path d="M7 4v16M17 4v16M4 8h16M4 16h16"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to AI Stylist</a>
+  <aside class="sidebar">
+    <a class="wordmark" href="./" aria-label="Antheia home">ANTHEIA<svg aria-hidden="true"><use href="#sparkle"/></svg></a>
+    <nav aria-label="Main navigation">
+      <a href="./"><svg aria-hidden="true"><use href="#home"/></svg><span>Style DNA</span></a>
+      <button type="button" data-action="shop"><svg aria-hidden="true"><use href="#search"/></svg><span>My Shop</span></button>
+      <button type="button" data-action="add"><svg aria-hidden="true"><use href="#plus"/></svg><span>Add Item</span></button>
+      <a href="./stylist.html" aria-current="page"><svg aria-hidden="true"><use href="#sparkle"/></svg><span>AI Stylist</span></a>
+      <a href="./closet.html"><svg aria-hidden="true"><use href="#closet"/></svg><span>My Closet</span></a>
+    </nav>
+    <div class="profile"><span class="avatar">AS</span><div><strong>Amina S.</strong><span>Personal plan</span></div></div>
+  </aside>
+
+  <main id="main" tabindex="-1" data-node-id="47:3964">
+    <header class="page-heading chat-heading">
+      <div>
+        <p class="pill personalized">AI personalized</p>
+        <h1>AI Stylist</h1>
+        <p class="subtitle">Explore your palette and find practical ways to shape your personal style.</p>
+      </div>
+      <div class="chat-header-actions">
+        <a class="explore-color" href="./color.html" data-node-id="91:130">Explore color &amp; image</a>
+        <button class="pill badge saved-top" type="button" data-action="saved" aria-label="Open saved outfits"><svg aria-hidden="true"><use href="#heart"/></svg><span id="saved-count">12</span></button>
+      </div>
+    </header>
+    <section class="workspace" aria-labelledby="greeting" data-node-id="47:4164">
+      <div class="workspace-intro">
+        <div class="greeting-line"><svg aria-hidden="true"><use href="#wave"/></svg><h2 id="greeting">Hi, I’m your personal AI Stylist!</h2></div>
+        <p>I know your Style Formula and Preferences. Tell me what you need — an outfit, advice on an item, or shopping options within your budget.</p>
+      </div>
+      <div class="workspace-body">
+        <div class="quick-actions">
+          <button class="quick-action" type="button" data-action="item-advice" data-node-id="47:4169"><strong>Advice on item</strong><span>Upload or paste a product link</span><svg aria-hidden="true"><use href="#diagonal"/></svg></button>
+          <a class="quick-action" href="./#outfits" data-node-id="47:4173"><strong>Generate outfits</strong><span>From my closet and online stores</span><svg aria-hidden="true"><use href="#sparkle"/></svg></a>
+        </div>
+
+        <div class="conversation" id="conversation" role="log" aria-label="Stylist conversation">
+          <p class="message user" data-node-id="47:4177">I need an autumn look under 50 000 ₸</p>
+          <div class="message assistant" data-node-id="47:4179">
+            <span class="message-author">Antheia <span>· Example</span></span>
+            <p>For this example, a 47 680 ₸ autumn look fits your Deep Winter palette. Try an ink coat, a cobalt knit and dark trousers.</p>
+          </div>
+        </div>
+        <form class="composer" id="stylist-composer" aria-label="Ask the stylist" data-node-id="47:4182">
+          <button class="attach" type="button" data-action="item-advice" aria-label="Ask about an item"><svg aria-hidden="true"><use href="#attach"/></svg></button>
+          <label class="sr-only" for="style-question">Style question</label>
+          <input id="style-question" type="text" maxlength="400" placeholder="Ask me any style question…" autocomplete="off" required>
+          <button class="send" type="submit" aria-label="Send message"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </form>
+      </div>
+    </section>
+    <p class="sr-only" id="wardrobe-status" role="status"></p>
+  </main>
+  <dialog id="closet-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header"><h2 id="dialog-title"></h2><form method="dialog"><button class="close" aria-label="Close dialog" type="submit">×</button></form></div>
+    <div id="dialog-body"></div>
+  </dialog>
+</body>
+</html>

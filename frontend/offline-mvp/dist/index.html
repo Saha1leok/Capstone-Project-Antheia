@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6fc">
+  <meta name="description" content="Antheia Style DNA: your style formula, color palette and curated outfit ideas.">
+  <title>Style DNA · Antheia</title>
+  <link rel="stylesheet" href="./closet.css">
+  <link rel="stylesheet" href="./dna.css">
+  <script src="./closet.js" defer></script>
+</head>
+<body class="dna">
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
+    <symbol id="sparkle" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0c1.55 6.48 5.52 10.45 12 12-6.48 1.55-10.45 5.52-12 12C10.45 17.52 6.48 13.55 0 12 6.48 10.45 10.45 6.48 12 0Z"/></symbol>
+    <symbol id="home" viewBox="0 0 24 24"><path d="m4 10 8-7 8 7v10H4z"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="13" cy="10" r="5"/><path d="m9.5 13.5-4 4"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></symbol>
+    <symbol id="closet" viewBox="0 0 24 24"><path d="M7 18h10m-8 3h6m-3-3v3m-2-10a3 3 0 1 1 4 0 4 4 0 1 1-4 5 4 4 0 1 1 0-5Z"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M20.8 9.2c0 4-5.1 7.3-8.8 10.2-3.7-2.9-8.8-6.2-8.8-10.2 0-5 6.3-6.3 8.8-2.4 2.5-3.9 8.8-2.6 8.8 2.4Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="colors" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 6l14 14M4 12l8 8m-2-16 10 10m-4-10 4 4"/></symbol>
+    <symbol id="preferences" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 8h16M4 12h16M4 16h16"/></symbol>
+    <symbol id="silhouette" viewBox="0 0 24 24"><path d="m12 3 9 9-9 9-9-9z"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to Style DNA</a>
+  <aside class="sidebar">
+    <a class="wordmark" href="./" aria-label="Antheia home">ANTHEIA<svg aria-hidden="true"><use href="#sparkle"/></svg></a>
+    <nav aria-label="Main navigation">
+      <a href="./" aria-current="page"><svg aria-hidden="true"><use href="#home"/></svg><span>Style DNA</span></a>
+      <button type="button" data-action="shop"><svg aria-hidden="true"><use href="#search"/></svg><span>My Shop</span></button>
+      <button type="button" data-action="add"><svg aria-hidden="true"><use href="#plus"/></svg><span>Add Item</span></button>
+      <a href="./stylist.html"><svg aria-hidden="true"><use href="#sparkle"/></svg><span>AI Stylist</span></a>
+      <a href="./closet.html"><svg aria-hidden="true"><use href="#closet"/></svg><span>My Closet</span></a>
+    </nav>
+    <div class="profile"><span class="avatar">AS</span><div><strong>Amina S.</strong><span>Personal plan</span></div></div>
+  </aside>
+  <main id="main" tabindex="-1" data-node-id="47:3962">
+    <header class="page-heading">
+      <div>
+        <p class="pill personalized">AI personalized</p>
+        <h1>My Style Formula</h1>
+        <p class="subtitle">Personal colors, preferences and outfits curated for today</p>
+      </div>
+      <button class="pill badge saved-top" type="button" data-action="saved" aria-label="Open saved outfits"><svg aria-hidden="true"><use href="#heart"/></svg><span id="saved-count">12</span></button>
+    </header>
+
+    <section class="formula" aria-labelledby="formula-heading" data-node-id="47:3992">
+      <h2 id="formula-heading">My Style Formula</h2>
+      <a class="pill formula-link" href="./color.html" data-node-id="47:3994">Color &amp; Style <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <div class="formula-grid">
+        <a class="formula-cell formula-color" href="./color.html#palette" data-node-id="47:3996"><svg aria-hidden="true"><use href="#colors"/></svg><span><strong>Color Type</strong><span>Deep Winter palette</span></span></a>
+        <div class="formula-cell"><svg aria-hidden="true"><use href="#preferences"/></svg><span><strong>Style Preferences</strong><span>Minimal · relaxed</span></span></div>
+        <div class="formula-cell formula-body"><svg aria-hidden="true"><use href="#silhouette"/></svg><span><strong>Body Type</strong><span>Balanced silhouette</span></span></div>
+      </div>
+    </section>
+
+    <section class="dna-outfits" id="outfits" aria-labelledby="today">
+      <h2 id="today" title="Example date from the prototype">Today, October 18</h2>
+      <div class="outfits-bar"><h3>Your Personal Outfits</h3><span class="pill badge weather" title="Example weather from the prototype">Astana · 8°C</span></div>
+      <div class="look-grid">
+        <article class="dna-look" data-node-id="47:4012">
+          <div class="look-heading"><h4>Astana Winter Ready</h4><button type="button" class="favorite" data-favorite="Astana Winter Ready" aria-label="Save Astana Winter Ready" aria-pressed="false"><svg aria-hidden="true"><use href="#heart"/></svg></button></div>
+          <img class="dna-look-image" data-node-id="47:4039" src="./images/astana-winter.png" width="700" height="467" alt="A clothing rack with layered winter jackets">
+          <div class="look-footer"><span class="pill look-count">5 items · 97%</span><button class="open-look" type="button" data-look="Astana Winter Ready">View items <svg aria-hidden="true"><use href="#arrow"/></svg></button></div>
+        </article>
+        <article class="dna-look" data-node-id="47:4021">
+          <div class="look-heading"><h4>Everyday Indigo Edit</h4><button type="button" class="favorite" data-favorite="Everyday Indigo Edit" aria-label="Save Everyday Indigo Edit" aria-pressed="false"><svg aria-hidden="true"><use href="#heart"/></svg></button></div>
+          <img class="dna-look-image" data-node-id="47:4040" src="./images/everyday-indigo.png" width="700" height="467" alt="Muted cool-toned shirts on wooden hangers">
+          <div class="look-footer"><span class="pill look-count">6 items · 94%</span><button class="open-look" type="button" data-look="Everyday Indigo Edit">View items <svg aria-hidden="true"><use href="#arrow"/></svg></button></div>
+        </article>
+        <article class="dna-look" data-node-id="47:4030">
+          <div class="look-heading"><h4>Tech Minimalist</h4><button type="button" class="favorite" data-favorite="Tech Minimalist" aria-label="Save Tech Minimalist" aria-pressed="false"><svg aria-hidden="true"><use href="#heart"/></svg></button></div>
+          <img class="dna-look-image" data-node-id="47:4041" src="./images/tech-minimalist.png" width="700" height="525" alt="A rack of neutral sweaters and coats">
+          <div class="look-footer"><span class="pill look-count">4 items · 92%</span><button class="open-look" type="button" data-look="Tech Minimalist">View items <svg aria-hidden="true"><use href="#arrow"/></svg></button></div>
+        </article>
+      </div>
+    </section>
+    <section class="dna-suggestion" aria-labelledby="ai-prompt" data-node-id="47:4042">
+      <div><h2 id="ai-prompt">Want a new look for tonight?</h2><p>Tell ANTHEIA your occasion and budget — we’ll compare matches across stores.</p></div>
+      <a class="pill ask-stylist" href="./stylist.html" data-node-id="47:4046">Ask AI Stylist <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </section>
+    <p class="sr-only" id="wardrobe-status" role="status"></p>
+  </main>
+  <dialog id="closet-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header"><h2 id="dialog-title"></h2><form method="dialog"><button class="close" aria-label="Close dialog" type="submit">×</button></form></div>
+    <div id="dialog-body"></div>
+  </dialog>
+</body>
+</html>

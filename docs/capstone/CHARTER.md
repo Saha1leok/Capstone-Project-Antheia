@@ -12,17 +12,18 @@ People who want to improve their personal image need a starting point for choosi
 
 ## Objectives
 
-Deliver an offline guest flow that uses manual style and occasion preferences to find a sample outfit within a hard budget cap. For CLO1 and CLO3, define the release scope and link implementation and verification to repository work.
+Deliver an offline prototype that demonstrates color guidance, outfit exploration, example styling advice and a basic wardrobe. For CLO1 and CLO3, define the release scope and link delivery and verification to repository work.
 
 ## Scope
 
-The guest demo covers manual preferences, a labelled sample catalog, itemized prices, a subtotal and empty results. Accounts, saved wardrobes, photo analysis, live styling responses, live retailer feeds, native apps and checkout are outside this release.
+The release covers Style DNA with three sample outfits, a Deep Winter palette with two style goals, a rule-based stylist chat and a local closet. Accounts, photo analysis, live AI, live retailer feeds, native apps and checkout are outside this release.
 
 ## Success criteria
 
-- A guest can request an outfit without an account or photo in the current demo.
-- An outfit above the hard budget limit is excluded and known prices sum to the displayed subtotal.
-- A request without a matching outfit displays an explicit empty state.
+- Style DNA shows three sample outfits with details and a favorite control.
+- The same sample palette leads to distinct Calm & polished and Bold & expressive recommendations.
+- Both stylist entry points open the chat, which replies to a color prompt with a labelled example.
+- A named wardrobe item remains visible in its category after reload on the same local origin.
 - A reviewer can trace a documented scope change from its issue to its pull request and commit.
 
 See the [MVP acceptance plan](MVP.md) for example inputs and evidence status.

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4fb">
+  <meta name="description" content="Organize your wardrobe and explore outfit ideas in Antheia My Closet.">
+  <title>My Closet · Antheia</title>
+  <link rel="stylesheet" href="./closet.css">
+  <script src="./closet.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
+    <symbol id="sparkle" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0c1.55 6.48 5.52 10.45 12 12-6.48 1.55-10.45 5.52-12 12C10.45 17.52 6.48 13.55 0 12 6.48 10.45 10.45 6.48 12 0Z"/></symbol>
+    <symbol id="home" viewBox="0 0 24 24"><path d="m4 10 8-7 8 7v10H4z"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="13" cy="10" r="5"/><path d="m9.5 13.5-4 4"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></symbol>
+    <symbol id="closet" viewBox="0 0 24 24"><path d="M7 18h10m-8 3h6m-3-3v3m-2-10a3 3 0 1 1 4 0 4 4 0 1 1-4 5 4 4 0 1 1 0-5Z"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M20.8 9.2c0 4-5.1 7.3-8.8 10.2-3.7-2.9-8.8-6.2-8.8-10.2 0-5 6.3-6.3 8.8-2.4 2.5-3.9 8.8-2.6 8.8 2.4Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to My Closet</a>
+  <aside class="sidebar">
+    <a class="wordmark" href="./" aria-label="Antheia home">ANTHEIA<svg aria-hidden="true"><use href="#sparkle"/></svg></a>
+    <nav aria-label="Main navigation">
+      <a href="./"><svg aria-hidden="true"><use href="#home"/></svg><span>Style DNA</span></a>
+      <button type="button" data-action="shop"><svg aria-hidden="true"><use href="#search"/></svg><span>My Shop</span></button>
+      <button type="button" data-action="add"><svg aria-hidden="true"><use href="#plus"/></svg><span>Add Item</span></button>
+      <a href="./stylist.html"><svg aria-hidden="true"><use href="#sparkle"/></svg><span>AI Stylist</span></a>
+      <a href="./closet.html" aria-current="page"><svg aria-hidden="true"><use href="#closet"/></svg><span>My Closet</span></a>
+    </nav>
+    <div class="profile"><span class="avatar">AS</span><div><strong>Amina S.</strong><span>Personal plan</span></div></div>
+  </aside>
+  <main id="main" tabindex="-1">
+    <header class="page-heading">
+      <div>
+        <p class="pill personalized">AI personalized</p>
+        <h1>My Closet</h1>
+        <p class="subtitle">Build your digital wardrobe and let AI combine it into outfits</p>
+      </div>
+      <button class="pill badge saved-top" type="button" data-action="saved" aria-label="Open saved outfits">
+        <svg aria-hidden="true"><use href="#heart"/></svg><span id="saved-count">12</span>
+      </button>
+    </header>
+    <section class="wardrobe-progress" aria-label="Wardrobe progress">
+      <div>
+        <p class="upload-label" id="uploaded">7 / 20 items uploaded</p>
+        <p class="progress-copy" id="progress-copy">Add at least 13 more items and your AI stylist will create stronger outfits.</p>
+        <div class="progress-details">
+          <div><label for="tops">Tops <span id="tops-count">3 / 6</span></label><progress id="tops" max="6" value="3"></progress></div>
+          <div><label for="bottoms">Bottoms <span id="bottoms-count">2 / 5</span></label><progress id="bottoms" max="5" value="2"></progress></div>
+        </div>
+      </div>
+      <button class="add-button" type="button" data-action="add">Add item<svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </section>
+    <section class="outfits" aria-labelledby="outfits-heading">
+      <h2 id="outfits-heading">My Closet Outfits</h2>
+      <div class="filters" role="group" aria-label="Filter outfits by occasion">
+        <button class="pill filter everyday" type="button" data-filter="Everyday" aria-pressed="true">Everyday · 3</button>
+        <button class="pill filter weekend" type="button" data-filter="Weekend" aria-pressed="false">Weekend · 2</button>
+        <button class="pill filter work" type="button" data-filter="Work" aria-pressed="false">Work · 4</button>
+      </div>
+      <article class="outfit-card">
+        <div class="look-placeholder" aria-hidden="true"></div>
+        <div class="look-content">
+          <h3 id="look-name">Cream tailored set</h3>
+          <p class="muted" id="look-summary">Blazer · trousers · sneakers</p>
+          <span class="pill look-count" id="look-count">4 items</span>
+          <button class="open-look" type="button" data-action="outfit">Open outfit<svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </article>
+      <p class="sr-only" id="outfit-status" role="status"></p>
+    </section>
+    <section class="categories" aria-label="Wardrobe categories">
+      <button class="category-card" type="button" data-category="upper">
+        <span class="category-mark"><svg aria-hidden="true"><use href="#plus"/></svg></span><span class="category-text"><strong>Upper Body</strong><span>Shirts · T-shirts · Jackets</span></span><span class="pill badge" data-count="upper">4 items</span>
+      </button>
+      <button class="category-card" type="button" data-category="lower">
+        <span class="category-mark"><svg aria-hidden="true"><use href="#plus"/></svg></span><span class="category-text"><strong>Lower Body</strong><span>Jeans · Pants · Shorts</span></span><span class="pill badge" data-count="lower">3 items</span>
+      </button>
+      <button class="category-card" type="button" data-category="shoes">
+        <span class="category-mark"><svg aria-hidden="true"><use href="#plus"/></svg></span><span class="category-text"><strong>Shoes</strong><span>Sneakers · Boots</span></span><span class="pill badge" data-count="shoes">2 items</span>
+      </button>
+      <button class="category-card" type="button" data-category="accessories">
+        <span class="category-mark"><svg aria-hidden="true"><use href="#plus"/></svg></span><span class="category-text"><strong>Accessories</strong><span>Bags · Belts · Hats</span></span><span class="pill badge" data-count="accessories">2 items</span>
+      </button>
+    </section>
+    <p class="sr-only" id="wardrobe-status" role="status"></p>
+  </main>
+  <dialog id="closet-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header"><h2 id="dialog-title"></h2><form method="dialog"><button class="close" aria-label="Close dialog" type="submit">×</button></form></div>
+    <div id="dialog-body"></div>
+  </dialog>
+</body>
+</html>
