@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antheia Outfit Demo</title>
+<link rel="stylesheet" href="demo.css">
+<script src="outfits.js" defer></script>
+<script src="demo.js" defer></script>
+<main>
+  <h1>Find an outfit</h1>
+  <p>Antheia uses a sample catalog for this demo. Prices are in KZT.</p>
+  <form id="preferences">
+    <label>Style
+      <select name="style">
+        <option value="casual">Casual</option>
+        <option value="minimal">Minimal</option>
+      </select>
+    </label>
+    <label>Occasion
+      <select name="occasion">
+        <option value="everyday">Everyday</option>
+        <option value="office">Office</option>
+        <option value="formal">Formal event</option>
+      </select>
+    </label>
+    <label>Maximum budget (KZT)
+      <input name="budget" type="number" min="1" step="1" value="25000" required>
+    </label>
+    <button>Find outfits</button>
+  </form>
+  <section aria-label="Outfit results" id="results" aria-live="polite"></section>
+  <p class="source">Catalog: Antheia sample data, 15 December 2026. Prices are illustrative.</p>
+</main>
+</html>
