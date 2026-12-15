@@ -2,7 +2,7 @@
 
 Ayaulym owns scope, documentation, the prototype walkthrough and the publication checklist in the solo repository. Independent review remains open to a supervisor or collaborator if one becomes available. The project currently has no assigned backup.
 
-The original YouTrack board shows the group history. In the solo repository, record new work in GitHub Issues and use the statuses Open, In Progress, In Review and Done in the issue checklist or board when available.
+The original YouTrack board shows the group history. GitHub Issues store the active tickets. The [board snapshot](BOARD.md) shows their workflow status and acceptance checks. Limit implementation in progress to one ticket for the solo owner.
 
 1. Open an issue with an owner and acceptance criteria.
 2. Make the change on a separate branch and open a PR to main.
